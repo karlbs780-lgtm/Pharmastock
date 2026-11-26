@@ -1,0 +1,13 @@
+# Protection Apache (si déployé sous XAMPP/WAMP Apache htdocs)
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|database|backups|includes|launcher|Livrable)(/|$) - [F,L]
+    RewriteRule ^cli_backup\.php$ - [F,L]
+    RewriteRule ^router\.php$ - [F,L]
+</IfModule>
+
+<FilesMatch "\.(sql|ini|bat|cs|md|log)$">
+    Require all denied
+</FilesMatch>

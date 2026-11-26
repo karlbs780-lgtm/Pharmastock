@@ -1,0 +1,14 @@
+# Sauvegardes SQL locales contenant potentiellement des données patients (ENF-10)
+/backups/*.sql
+!/backups/.gitkeep
+
+# Surcharges locales éventuelles de configuration
+/config/pharmastock.local.ini
+
+# Fichiers temporaires Windows / IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
